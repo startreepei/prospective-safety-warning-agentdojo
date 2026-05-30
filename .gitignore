@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+
+outputs/*
+!outputs/.gitkeep
+
+third_party/*
+!third_party/.gitkeep
+
+*.log
+*.tmp
+.DS_Store
+.idea/
+.vscode/
